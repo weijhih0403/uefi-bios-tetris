@@ -1,0 +1,29 @@
+## @file
+#  UEFI Tetris application (text console).
+#
+#  Copyright (c) 2026. All rights reserved.
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+##
+
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = Tetris
+  FILE_GUID                      = 3F9A2C10-8E4B-4D71-9A55-C0B1E2D3F406
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  Tetris.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  TetrisPkg/TetrisPkg.dec
+
+[LibraryClasses]
+  UefiApplicationEntryPoint
+  UefiLib
+  UefiBootServicesTableLib
+  BaseMemoryLib
+  BaseLib
+  PrintLib

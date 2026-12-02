@@ -1,0 +1,20 @@
+# EDK II tree (clone separately — see README)
+edk2/
+
+# Build outputs
+Build/
+Conf/
+esp/EFI/BOOT/*.EFI
+esp/EFI/BOOT/*.efi
+
+# Tool / IDE junk
+*.pyc
+__pycache__/
+.vs/
+*.obj
+*.lib
+*.dll
+*.pdb
+
+# Runtime OVMF vars copy
+vendor/OVMF_VARS.runtime.fd
